@@ -25,6 +25,9 @@ function determinarDia() {
         case 7:
             resultado = "Domingo";
             break;
+         case 8:
+            resultado = "Festivo";
+            break;
         default:
             resultado = "Número inválido. Ingresa un número del 1 al 7.";
     }
